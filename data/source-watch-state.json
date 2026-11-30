@@ -6,8 +6,8 @@
       "url": "https://upsc.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-20",
-      "note": "Could not check: HTTP 403 (remote server blocked or rejected request); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-11-30",
+      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
     },
     "ssc": {
       "name": "Staff Selection Commission (SSC)",
@@ -20,16 +20,17 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "reachable",
+      "status": "unreachable",
       "fingerprint": "5d747bec16d2af0b857c070241302ddc15f9919a90c7e5ff2d02e79495c7a79f",
-      "last_change_or_status_date": "2026-11-29"
+      "last_change_or_status_date": "2026-11-30",
+      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "1e9af388689dd7d91b8b6dc73c6df96b4b9b247e8062092e2feac4a7d364dcf7",
-      "last_change_or_status_date": "2026-11-29"
+      "fingerprint": "b86753c0841912254b160775635db2c3deca9a80d33b0daec2b9294cb888eee1",
+      "last_change_or_status_date": "2026-11-30"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -44,8 +45,8 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-27",
-      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-11-30",
+      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
@@ -66,16 +67,16 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "e1d433be345b1ca4018ac7f77ee691c5a1facc37bb1ae8a9d4781ed67c349b14",
-      "last_change_or_status_date": "2026-11-29"
+      "fingerprint": "4e8a9d2847e01efe7321b9f9d0766baa25f1fc09a5c6c386bd8eb25a8d4d927b",
+      "last_change_or_status_date": "2026-11-30"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
       "url": "https://navodaya.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-24",
-      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-11-30",
+      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
     },
     "employment-news": {
       "name": "Employment News",
