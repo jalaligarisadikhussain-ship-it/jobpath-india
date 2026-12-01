@@ -6,8 +6,8 @@
       "url": "https://upsc.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-30",
-      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-01",
+      "note": "Could not check: HTTP 403 (remote server blocked or rejected request); not proof of a closed recruitment"
     },
     "ssc": {
       "name": "Staff Selection Commission (SSC)",
@@ -29,8 +29,8 @@
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "b86753c0841912254b160775635db2c3deca9a80d33b0daec2b9294cb888eee1",
-      "last_change_or_status_date": "2026-11-30"
+      "fingerprint": "5b281642318ced9ca287d0dd6ea0ba1fb2ca80d970d02b7f2a32d17f738223c8",
+      "last_change_or_status_date": "2026-12-01"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -45,8 +45,8 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-30",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-01",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
@@ -67,16 +67,16 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "4e8a9d2847e01efe7321b9f9d0766baa25f1fc09a5c6c386bd8eb25a8d4d927b",
-      "last_change_or_status_date": "2026-11-30"
+      "fingerprint": "508a280bbf6d55fdc93ffcb9b87e7588d2a620c92053aeb8749998dc489b16af",
+      "last_change_or_status_date": "2026-12-01"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
       "url": "https://navodaya.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-30",
-      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-01",
+      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
     },
     "employment-news": {
       "name": "Employment News",
