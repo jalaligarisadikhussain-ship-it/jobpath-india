@@ -28,8 +28,8 @@
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "7a36b9dccb43cefd6d7788120d7ae1b863d7625ae6255b62a345e7b82828800d",
-      "last_change_or_status_date": "2026-12-04"
+      "fingerprint": "3b04801daca0cd133f4a0740b6c6cb17c6949892b6e69ecab9676990f2e41515",
+      "last_change_or_status_date": "2026-12-05"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -44,8 +44,8 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-04",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-05",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
@@ -66,8 +66,8 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "db078e04b1767ffe11a367af478d071940c3c2c2f296ced2fc93f9cc0e321cc4",
-      "last_change_or_status_date": "2026-12-04"
+      "fingerprint": "7e9d60eba44e6d390abb85f1ac14ec28a7547c3fd8994a353876275fb21ddabc",
+      "last_change_or_status_date": "2026-12-05"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
