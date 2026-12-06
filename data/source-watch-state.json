@@ -28,8 +28,8 @@
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "3b04801daca0cd133f4a0740b6c6cb17c6949892b6e69ecab9676990f2e41515",
-      "last_change_or_status_date": "2026-12-05"
+      "fingerprint": "a66781803cc775606c8776e4432a175c83b9fab0fc40ab4a737a5ed3a71775b0",
+      "last_change_or_status_date": "2026-12-06"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -59,15 +59,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "aad0ec101574ce12c24d5b44f665bbadeb8314decb8a5352bf6690c5c13748c8",
-      "last_change_or_status_date": "2026-11-28"
+      "fingerprint": "a9b519c53d7a4c015601953698143db9fb9d55c6512b8cf44091b2b3c4f31d10",
+      "last_change_or_status_date": "2026-12-06"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "7e9d60eba44e6d390abb85f1ac14ec28a7547c3fd8994a353876275fb21ddabc",
-      "last_change_or_status_date": "2026-12-05"
+      "fingerprint": "30c00a137f6582dee0d83f8f3c3a26f6345a5b1dac838ba8bdf00af3508d31ff",
+      "last_change_or_status_date": "2026-12-06"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
@@ -82,8 +82,8 @@
       "url": "https://employmentnews.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-11-23",
-      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-06",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "cwc": {
       "name": "Central Warehousing Corporation — Careers",
