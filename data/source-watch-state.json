@@ -21,15 +21,15 @@
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
       "status": "reachable",
-      "fingerprint": "5f6bdcaac24fc20f625a2e57de2b936b573c9e0df3af70ebd2b6db9458a7b52d",
-      "last_change_or_status_date": "2026-12-08"
+      "fingerprint": "81c3a53402922174fc1bfedf802135469a35bbb2463f379f9aced00c8f17bfcd",
+      "last_change_or_status_date": "2026-12-10"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "1cb3a7f1cd0286761371f4038ec40d59b3e8f76f1b2ecfaad2efe862b84995ad",
-      "last_change_or_status_date": "2026-12-09"
+      "fingerprint": "d20d78ccecfa7049712481f7c333c9e370475ddb4ad3a5261914b28f23582b11",
+      "last_change_or_status_date": "2026-12-10"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -59,15 +59,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "a9b519c53d7a4c015601953698143db9fb9d55c6512b8cf44091b2b3c4f31d10",
-      "last_change_or_status_date": "2026-12-06"
+      "fingerprint": "8d6d09954067fa86ef6726061116c0011471363f8b22d0ab9c22180a02bfb7f2",
+      "last_change_or_status_date": "2026-12-10"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "c79fe734219fe1c0e00607e257545fe8875563570aca150f87e4f68575215216",
-      "last_change_or_status_date": "2026-12-09"
+      "fingerprint": "06e68a2f45ef53cfb60519b2617c6361e3e91281d6fd786935b3c652c876f0c9",
+      "last_change_or_status_date": "2026-12-10"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
