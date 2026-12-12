@@ -20,16 +20,17 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "reachable",
+      "status": "unreachable",
       "fingerprint": "45333a4a9ce0566aa229e2cba14728bc122b407a83fdcf3fc802f07e13588bea",
-      "last_change_or_status_date": "2026-12-11"
+      "last_change_or_status_date": "2026-12-12",
+      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "7ddd27e7113a40c46d0af4a4420ebdfe0f601c7459d4d4a5882ee07adcecdb6c",
-      "last_change_or_status_date": "2026-12-11"
+      "fingerprint": "53fa55e358dc5bf0a01479e6c8a7abc14da763fe8c8df924ed8466c6e2c29fa2",
+      "last_change_or_status_date": "2026-12-12"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -66,8 +67,8 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "e7a2cfd9fd853b2dd0ed9120e1337054ab6491a8ece59e05fe03fbf860804b45",
-      "last_change_or_status_date": "2026-12-11"
+      "fingerprint": "97618841250e3f643792f9df7c99947aba4664c354cd1359b86a050f7a12907d",
+      "last_change_or_status_date": "2026-12-12"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
@@ -89,8 +90,8 @@
       "name": "Central Warehousing Corporation — Careers",
       "url": "https://cwceportal.com/careers",
       "status": "reachable",
-      "fingerprint": "054f22265e3e731e716780f79d65734e7e94512fe4e63c49dee60b04710cf6ff",
-      "last_change_or_status_date": "2026-10-28"
+      "fingerprint": "b4c2e7b14c968b1e188c32a17453bcac55335484962d5b60fb8980c24acf0b3c",
+      "last_change_or_status_date": "2026-12-12"
     },
     "national-insurance": {
       "name": "National Insurance Company — Recruitment",
