@@ -2,7 +2,7 @@
 
 **NOT published jobs.** These are links discovered on known official source pages.
 A link does not establish a real vacancy, open application, deadline or eligibility.
-**Total links:** 3 | **Awaiting review:** 3 | **PDFs examined:** 3
+**Total links:** 5 | **Awaiting review:** 5 | **PDFs examined:** 5
 
 **PDF evidence below is unverified text, not structured job data.**
 
@@ -14,6 +14,8 @@ qualification, age, fees, notification number, dates, corrigenda and application
 | Central Warehousing Corporation — Careers | Click here | 2026-10-28 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/45_Detailed Advertisement_7109fe46-7e18-4b68-84a5-8b6d6708e571.pdf) |
 | Central Warehousing Corporation — Careers | Click here | 2026-10-28 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/44/44_Notice for Engagement of Consultant_482c03e5-ba5f-47ba-8a35-d40667a0c446.pdf) |
 | Central Warehousing Corporation — Careers | IMPORTANT NOTICE | 2026-10-28 | requires_ocr_or_manual_read | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/IMPORTANT NOTICE.pdf) |
+| Central Warehousing Corporation — Careers | Hindi | 2026-12-13 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/CWC (AM, Jr. Exec) IH Hindi 2026.pdf) |
+| Central Warehousing Corporation — Careers | English | 2026-12-13 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/CWC (AM, Jr. Exec) IH Eng 2026.pdf) |
 
 ## Unverified excerpts from original PDFs
 
@@ -28,6 +30,11 @@ These lines require checking the original layout, tables and any corrigenda.
 - PDF page 1: Pay Scale/Level and
 - PDF page 1: Pay Scale/Level
 - PDF page 1: (i) Interested and eligible candidates shall have to apply Online through the link:
+
+### English
+- PDF page 1: ONLINE EXAMINATION - RECRUITMENT OF ASSISTANT MANAGER (GENERAL), ASSISTANT MANAGER
+- PDF page 1: Structure of the test for the post of Assistant Manager (General)
+- PDF page 1: The minimum qualifying marks for the Language &amp; Comprehension Abilities - Descriptive Test for all the posts will
 
 
 **Safety:** Discovery does not edit the public jobs database.

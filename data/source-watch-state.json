@@ -22,15 +22,15 @@
       "url": "https://www.ibps.in/",
       "status": "unreachable",
       "fingerprint": "45333a4a9ce0566aa229e2cba14728bc122b407a83fdcf3fc802f07e13588bea",
-      "last_change_or_status_date": "2026-12-12",
-      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-13",
+      "note": "Could not check: network/DNS/TLS error (ConnectionResetError); not proof of a closed recruitment"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "53fa55e358dc5bf0a01479e6c8a7abc14da763fe8c8df924ed8466c6e2c29fa2",
-      "last_change_or_status_date": "2026-12-12"
+      "fingerprint": "ee29320308324b44ffe4ffa6fafb6c02de1c5225dd1bb4db5775c84f2728cac3",
+      "last_change_or_status_date": "2026-12-13"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -60,15 +60,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "1a5b1a0d1730e49c4c9f081b517c801c7e9fa8b8196ab9b6b9fad25ecf79879a",
-      "last_change_or_status_date": "2026-12-11"
+      "fingerprint": "360d503c7510ab22c17cfced825a769d9b16beb071129230908d271dca7902d8",
+      "last_change_or_status_date": "2026-12-13"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "97618841250e3f643792f9df7c99947aba4664c354cd1359b86a050f7a12907d",
-      "last_change_or_status_date": "2026-12-12"
+      "fingerprint": "e6feed7696c224b4bb53422724b5a17ff2708424ec13d2fb4793d2efba897818",
+      "last_change_or_status_date": "2026-12-13"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
@@ -90,8 +90,8 @@
       "name": "Central Warehousing Corporation — Careers",
       "url": "https://cwceportal.com/careers",
       "status": "reachable",
-      "fingerprint": "b4c2e7b14c968b1e188c32a17453bcac55335484962d5b60fb8980c24acf0b3c",
-      "last_change_or_status_date": "2026-12-12"
+      "fingerprint": "b64d8b7415612b1d15ededa1039b2fbc695e826d82a131f76d8db9ce6065c908",
+      "last_change_or_status_date": "2026-12-13"
     },
     "national-insurance": {
       "name": "National Insurance Company — Recruitment",

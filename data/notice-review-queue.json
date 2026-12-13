@@ -164,6 +164,107 @@
         "evidence": [],
         "checked_on": "2026-10-28"
       }
+    },
+    {
+      "id": "4713fa2954eebbc2db97",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "Hindi",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/45/CWC (AM, Jr. Exec) IH Hindi 2026.pdf",
+      "first_seen": "2026-12-13",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "needs_manual_verification",
+        "page_count": 8,
+        "pages_scanned": 8,
+        "text_characters": 28718,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [],
+        "checked_on": "2026-12-13"
+      }
+    },
+    {
+      "id": "1778e10daa0ce4e412cd",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "English",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/45/CWC (AM, Jr. Exec) IH Eng 2026.pdf",
+      "first_seen": "2026-12-13",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "needs_manual_verification",
+        "page_count": 8,
+        "pages_scanned": 8,
+        "text_characters": 28808,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [
+          {
+            "page": 1,
+            "excerpt": "ONLINE EXAMINATION - RECRUITMENT OF ASSISTANT MANAGER (GENERAL), ASSISTANT MANAGER"
+          },
+          {
+            "page": 1,
+            "excerpt": "Structure of the test for the post of Assistant Manager (General)"
+          },
+          {
+            "page": 1,
+            "excerpt": "The minimum qualifying marks for the Language & Comprehension Abilities - Descriptive Test for all the posts will"
+          },
+          {
+            "page": 1,
+            "excerpt": "Structure of the Test for the posts of Assistant Manager (Technical), Assistant Manager (Finance), Assistant"
+          },
+          {
+            "page": 1,
+            "excerpt": "The minimum qualifying marks for the Language & Comprehension Abilities - Descriptive Test for all the posts will be"
+          },
+          {
+            "page": 2,
+            "excerpt": "Structure of the Test for the post of Junior Executive (Technical)"
+          },
+          {
+            "page": 2,
+            "excerpt": "Structure of the Test for the post of Junior Executive (General)"
+          },
+          {
+            "page": 2,
+            "excerpt": "The time for the test is 180 minutes as per the posts, however you may have to be at the venue for approximately 240"
+          },
+          {
+            "page": 7,
+            "excerpt": "as appearing on the photo identity proof. Female candidates who have changed first/last/middle name post"
+          },
+          {
+            "page": 7,
+            "excerpt": "their name will be allowed only if they produce Gazette notification/their marriage certificate/affidavit."
+          },
+          {
+            "page": 8,
+            "excerpt": "selection process will lead to disqualification of the candidate from the selection process and he/she will not be"
+          },
+          {
+            "page": 8,
+            "excerpt": "allowed to appear in any recruitment process of the CWC in the future. If such instances go undetected during"
+          }
+        ],
+        "checked_on": "2026-12-13"
+      }
     }
   ]
 }
