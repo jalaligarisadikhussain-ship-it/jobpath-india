@@ -265,6 +265,107 @@
         ],
         "checked_on": "2026-12-13"
       }
+    },
+    {
+      "id": "4ab9ef9d525263733788",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "Hindi",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/45/Information Handout Hindi 2026.pdf",
+      "first_seen": "2026-12-15",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "needs_manual_verification",
+        "page_count": 8,
+        "pages_scanned": 8,
+        "text_characters": 29349,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [],
+        "checked_on": "2026-12-15"
+      }
+    },
+    {
+      "id": "05ef93117dcb7b691ccf",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "English",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/45/Information Handout English 2026.pdf",
+      "first_seen": "2026-12-15",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "needs_manual_verification",
+        "page_count": 8,
+        "pages_scanned": 8,
+        "text_characters": 29404,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [
+          {
+            "page": 1,
+            "excerpt": "ONLINE EXAMINATION - RECRUITMENT OF ASSISTANT MANAGER (GENERAL), A SSISTANT MANAGER"
+          },
+          {
+            "page": 1,
+            "excerpt": "Structure of the test for the post of Assistant Manager (General)"
+          },
+          {
+            "page": 1,
+            "excerpt": "The minimum qualifying marks for the Language & Comprehension Abilities - Descriptive Test for all the posts will"
+          },
+          {
+            "page": 1,
+            "excerpt": "Structure of the Test for the posts of Assistant Manager (Technical), Assistant Manager (Finance), Assistant"
+          },
+          {
+            "page": 1,
+            "excerpt": "The minimum qualifying marks for the Language & Comprehension Abilities - Descriptive Test for all the posts will be"
+          },
+          {
+            "page": 2,
+            "excerpt": "Structure of the Test for the post of Junior Executive (Technical)"
+          },
+          {
+            "page": 2,
+            "excerpt": "Structure of the Test for the post of Junior Executive (General)"
+          },
+          {
+            "page": 2,
+            "excerpt": "The time for the test is 180 minutes as per the posts, however you may have to be at the venue for approximately 240"
+          },
+          {
+            "page": 7,
+            "excerpt": "Mechanical posts and use of simple calculator is permitted in professional knowledge test only for Assistant"
+          },
+          {
+            "page": 7,
+            "excerpt": "Manager (Finance) post. Such calculator will be made available online on the screen of candidates of only"
+          },
+          {
+            "page": 7,
+            "excerpt": "these posts."
+          },
+          {
+            "page": 7,
+            "excerpt": "as appearing on the photo identity proof. Female candidates who have changed first/last/middle name post"
+          }
+        ],
+        "checked_on": "2026-12-15"
+      }
     }
   ]
 }

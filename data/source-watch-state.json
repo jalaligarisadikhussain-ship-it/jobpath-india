@@ -29,8 +29,8 @@
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "fff2e479860ed206899ceef9d8e8169597ebc93069c2d05b15f4f8037b65c738",
-      "last_change_or_status_date": "2026-12-14"
+      "fingerprint": "e0c8a7a18de5c1dbb6333ba3ac04014758ba39a15cfe84ba7b987f4af7546b5a",
+      "last_change_or_status_date": "2026-12-15"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -45,8 +45,8 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-14",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-15",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
@@ -60,15 +60,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "1a5b1a0d1730e49c4c9f081b517c801c7e9fa8b8196ab9b6b9fad25ecf79879a",
-      "last_change_or_status_date": "2026-12-14"
+      "fingerprint": "35c56ab25622771b83206531f997fcd0a2023fc1f08c45cfe1ea2199e93a6cb4",
+      "last_change_or_status_date": "2026-12-15"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "20d427fc663a8748151d12ea7db7094b0c463690cdb15c2660bdb34ef85be2b8",
-      "last_change_or_status_date": "2026-12-14"
+      "fingerprint": "f1821b87fc3e7f8ceb8f2ef50fd952cbb2d25f7e39ccc7869e7cfb6771c5e6c5",
+      "last_change_or_status_date": "2026-12-15"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
