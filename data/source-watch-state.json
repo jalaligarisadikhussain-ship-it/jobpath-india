@@ -14,23 +14,22 @@
       "url": "https://ssc.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-10-28",
-      "note": "Could not check: unexpectedly short website response; not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-18",
+      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
     },
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "unreachable",
-      "fingerprint": "45333a4a9ce0566aa229e2cba14728bc122b407a83fdcf3fc802f07e13588bea",
-      "last_change_or_status_date": "2026-12-14",
-      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "0a13c4827693849664f2cf27b2b8096eab4cc72dc7127b2a3686da989725df73",
+      "last_change_or_status_date": "2026-12-18"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "ecb58e2a6287bbf925bd9bd06420d891ab711d6ba346e05828c01e08aeefdf49",
-      "last_change_or_status_date": "2026-12-17"
+      "fingerprint": "160ad9712f4a799e6522a0fc6e3f2032f1ebc40f3bb581eb237decfbc0fe3376",
+      "last_change_or_status_date": "2026-12-18"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -60,23 +59,23 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "e26a503f8239d9ebe8ed5afd9f288d8130e1d40ac087721e01950bc2ff78250c",
-      "last_change_or_status_date": "2026-12-17"
+      "fingerprint": "1a5b1a0d1730e49c4c9f081b517c801c7e9fa8b8196ab9b6b9fad25ecf79879a",
+      "last_change_or_status_date": "2026-12-18"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "99103004f7ed3b105015ae075160bd1d855b4d5faa879b9c12fbdd1e1d2d66dc",
-      "last_change_or_status_date": "2026-12-17"
+      "fingerprint": "dbbd2096b81cb7879816f8887f12f133de2f87118a1a58a44300df353fcd8d5d",
+      "last_change_or_status_date": "2026-12-18"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
       "url": "https://navodaya.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-17",
-      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-18",
+      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
     },
     "employment-news": {
       "name": "Employment News",
@@ -90,8 +89,8 @@
       "name": "Central Warehousing Corporation — Careers",
       "url": "https://cwceportal.com/careers",
       "status": "reachable",
-      "fingerprint": "b64d8b7415612b1d15ededa1039b2fbc695e826d82a131f76d8db9ce6065c908",
-      "last_change_or_status_date": "2026-12-13"
+      "fingerprint": "a80876d9813215e909e4f1bba08b95f038b672a7f37360891ff58e8c7c9756ff",
+      "last_change_or_status_date": "2026-12-18"
     },
     "national-insurance": {
       "name": "National Insurance Company — Recruitment",

@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "notices": []
+  "notices": [
+    {
+      "id": "737807e7b8e2a6ec03ce",
+      "title": "Advertisement for MD CWC",
+      "organization": "Central Warehousing Corporation — Careers",
+      "source_id": "cwc",
+      "noticeUrl": "https://cwceportal.com/Careers/Guidelines/46/46_Advertisement for MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf",
+      "detectedDate": "2026-12-18",
+      "verificationStatus": "automatically_detected_unverified",
+      "applicationStatus": "unknown"
+    }
+  ]
 }

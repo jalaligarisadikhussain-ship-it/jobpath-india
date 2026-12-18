@@ -2,7 +2,7 @@
 
 **NOT published jobs.** These are links discovered on known official source pages.
 A link does not establish a real vacancy, open application, deadline or eligibility.
-**Total links:** 7 | **Awaiting review:** 7 | **PDFs examined:** 7
+**Total links:** 8 | **Awaiting review:** 8 | **PDFs examined:** 8
 
 **PDF evidence below is unverified text, not structured job data.**
 
@@ -18,6 +18,7 @@ qualification, age, fees, notification number, dates, corrigenda and application
 | Central Warehousing Corporation — Careers | English | 2026-12-13 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/CWC (AM, Jr. Exec) IH Eng 2026.pdf) |
 | Central Warehousing Corporation — Careers | Hindi | 2026-12-15 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/Information Handout Hindi 2026.pdf) |
 | Central Warehousing Corporation — Careers | English | 2026-12-15 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/Information Handout English 2026.pdf) |
+| Central Warehousing Corporation — Careers | Click here | 2026-12-18 | requires_ocr_or_manual_read | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/46/46_Advertisement for MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf) |
 
 ## Unverified excerpts from original PDFs
 

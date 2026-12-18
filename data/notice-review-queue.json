@@ -366,6 +366,32 @@
         ],
         "checked_on": "2026-12-15"
       }
+    },
+    {
+      "id": "737807e7b8e2a6ec03ce",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "Click here",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/46/46_Advertisement for MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf",
+      "first_seen": "2026-12-18",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "requires_ocr_or_manual_read",
+        "page_count": 6,
+        "pages_scanned": 6,
+        "text_characters": 0,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [],
+        "checked_on": "2026-12-18"
+      }
     }
   ]
 }
