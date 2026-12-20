@@ -20,10 +20,9 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "unreachable",
-      "fingerprint": "0a13c4827693849664f2cf27b2b8096eab4cc72dc7127b2a3686da989725df73",
-      "last_change_or_status_date": "2026-12-19",
-      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "9d2f25e08535383cf68a7c241cb10be6cd8776f94846d6523674148fffdc5c6c",
+      "last_change_or_status_date": "2026-12-20"
     },
     "sbi": {
       "name": "State Bank of India Careers",
@@ -46,8 +45,8 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-19",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-20",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
@@ -68,8 +67,8 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "730c1e2d8848bed8a545fe1d60aab32972490f1a3c1225bd2fafc9d239f39066",
-      "last_change_or_status_date": "2026-12-19"
+      "fingerprint": "8329fde1894c309180b585141183bf64cae5295f6ca3901f2e1582552ee0993a",
+      "last_change_or_status_date": "2026-12-20"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
