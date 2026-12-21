@@ -21,8 +21,8 @@
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
       "status": "reachable",
-      "fingerprint": "9d2f25e08535383cf68a7c241cb10be6cd8776f94846d6523674148fffdc5c6c",
-      "last_change_or_status_date": "2026-12-20"
+      "fingerprint": "007e9a7b6fed390ee7f8b282fb009f54e57f5d1505ebb5797c4c81900cc247bb",
+      "last_change_or_status_date": "2026-12-21"
     },
     "sbi": {
       "name": "State Bank of India Careers",
@@ -60,15 +60,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "2f53475761e8ce10fb88b2c768262014e84d2784d86cca5fa16372cab019f6df",
-      "last_change_or_status_date": "2026-12-19"
+      "fingerprint": "0827599297a6532c9a5a20e27cd76e07d9de0a29f2193ed3dbd1cbe4b15f5304",
+      "last_change_or_status_date": "2026-12-21"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "8329fde1894c309180b585141183bf64cae5295f6ca3901f2e1582552ee0993a",
-      "last_change_or_status_date": "2026-12-20"
+      "fingerprint": "156ae848621de1455dc84f9a26b585a389bdb2a3e374617c1df6a12c5fbf3598",
+      "last_change_or_status_date": "2026-12-21"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
