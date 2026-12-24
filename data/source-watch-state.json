@@ -20,17 +20,16 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "unreachable",
-      "fingerprint": "e4e343aa89b946650ee49c277993e12eb01da0c39d41ad111046911116490702",
-      "last_change_or_status_date": "2026-12-23",
-      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "5544176490dbc8edfe779c7efb942d806aae16ab98c639287932e28772b086cb",
+      "last_change_or_status_date": "2026-12-24"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "18f7ebe59a41a146a2931d364dff4d57c8ea6cf2bb85bba621cb5ef025576d77",
-      "last_change_or_status_date": "2026-12-23"
+      "fingerprint": "60811a015fd55026a507eaeb37f7d2227e84f203b2ff15ef9bac0538d60ce0ee",
+      "last_change_or_status_date": "2026-12-24"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -45,38 +44,37 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-22",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-24",
+      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
       "url": "https://www.tgpsc.gov.in/",
-      "status": "unreachable",
-      "fingerprint": "510b3bec89605dae6ed631fa77bb22bd895e6b87a01702dfa6d5a7b4dea99e2a",
-      "last_change_or_status_date": "2026-11-22",
-      "note": "Could not check: HTTP 403 (remote server blocked or rejected request); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "97f1b38b03b075b74d9b804d6d495c34c7f53035858460cd731f7e7282ee16a1",
+      "last_change_or_status_date": "2026-12-24"
     },
     "ctet": {
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "2f53475761e8ce10fb88b2c768262014e84d2784d86cca5fa16372cab019f6df",
-      "last_change_or_status_date": "2026-12-22"
+      "fingerprint": "25b1ee8a94b937a6096fb51bc3d8c3987e3572a2e77772548b50294e62583a7d",
+      "last_change_or_status_date": "2026-12-24"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "466175989149237adef2cc37b08d1c139b4c560464e5ff2cd904327c0766d69b",
-      "last_change_or_status_date": "2026-12-23"
+      "fingerprint": "51f7e86329e08f613e2423485103943d88513e5e6903acd77aaa939dce925bc8",
+      "last_change_or_status_date": "2026-12-24"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
       "url": "https://navodaya.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-23",
-      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-24",
+      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
     },
     "employment-news": {
       "name": "Employment News",
