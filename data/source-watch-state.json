@@ -20,16 +20,17 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "reachable",
+      "status": "unreachable",
       "fingerprint": "49d0057c53fe6a6cc1807f33c072128135bc788054d97383dd0719af0b9a1dc4",
-      "last_change_or_status_date": "2026-12-25"
+      "last_change_or_status_date": "2026-12-26",
+      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "b09b3b06fe368a62bd903a08eba4275426ae0733e22a25c72885e63e1e5cb87c",
-      "last_change_or_status_date": "2026-12-25"
+      "fingerprint": "64621c539c13a987e2744e5a54cb532c413504946b21dfe0befc5cd8e7b1cd8b",
+      "last_change_or_status_date": "2026-12-26"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -44,15 +45,16 @@
       "url": "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-24",
-      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-26",
+      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
     },
     "tgpsc": {
       "name": "Telangana Public Service Commission",
       "url": "https://www.tgpsc.gov.in/",
-      "status": "reachable",
+      "status": "unreachable",
       "fingerprint": "97f1b38b03b075b74d9b804d6d495c34c7f53035858460cd731f7e7282ee16a1",
-      "last_change_or_status_date": "2026-12-24"
+      "last_change_or_status_date": "2026-12-26",
+      "note": "Could not check: HTTP 403 (remote server blocked or rejected request); not proof of a closed recruitment"
     },
     "ctet": {
       "name": "Central Teacher Eligibility Test",
@@ -65,8 +67,8 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "aa325376bcff438f1c8f066587935c842e157bbaae8e4c775949b9d0bfdf5f74",
-      "last_change_or_status_date": "2026-12-25"
+      "fingerprint": "22adbd338f917ffe88da664ebf9f7c9e82b17974d7c6a99c82457fcf7516195e",
+      "last_change_or_status_date": "2026-12-26"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
