@@ -20,16 +20,17 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "reachable",
+      "status": "unreachable",
       "fingerprint": "fdc80eec4c23e88bb08a4531d0d891e4ae8c484292dee42c0faab52829f7395e",
-      "last_change_or_status_date": "2026-12-28"
+      "last_change_or_status_date": "2026-12-30",
+      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "c3e8da02ed12833e19708bdc54ea60010d25c6789773f769af7c52f5d9d7270f",
-      "last_change_or_status_date": "2026-12-29"
+      "fingerprint": "f8484e0aa9108d196d83faf4400200b4f7bd6ac94cee42b3c820d15d74c258f4",
+      "last_change_or_status_date": "2026-12-30"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -59,23 +60,23 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "25b1ee8a94b937a6096fb51bc3d8c3987e3572a2e77772548b50294e62583a7d",
-      "last_change_or_status_date": "2026-12-24"
+      "fingerprint": "7a9bfbde05bca5e226bf1133b6eaf733070df0b4d5e78d499476fe927d0db5ec",
+      "last_change_or_status_date": "2026-12-30"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "3c2170606df9f1b5717c3566dcd0fb23f559df9b55b3895461406dd3e61e0654",
-      "last_change_or_status_date": "2026-12-29"
+      "fingerprint": "e637294be85d6822f24b3942083f3a8441270fc33ce70d227f948657d2fbf969",
+      "last_change_or_status_date": "2026-12-30"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
       "url": "https://navodaya.gov.in/",
       "status": "unreachable",
       "fingerprint": null,
-      "last_change_or_status_date": "2026-12-29",
-      "note": "Could not check: network/DNS/TLS error (gaierror); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-30",
+      "note": "Could not check: network/DNS/TLS error (OSError); not proof of a closed recruitment"
     },
     "employment-news": {
       "name": "Employment News",
@@ -88,10 +89,9 @@
     "cwc": {
       "name": "Central Warehousing Corporation — Careers",
       "url": "https://cwceportal.com/careers",
-      "status": "unreachable",
+      "status": "reachable",
       "fingerprint": "a80876d9813215e909e4f1bba08b95f038b672a7f37360891ff58e8c7c9756ff",
-      "last_change_or_status_date": "2026-12-29",
-      "note": "Could not check: network/DNS/TLS error (TimeoutError); not proof of a closed recruitment"
+      "last_change_or_status_date": "2026-12-30"
     },
     "national-insurance": {
       "name": "National Insurance Company — Recruitment",
