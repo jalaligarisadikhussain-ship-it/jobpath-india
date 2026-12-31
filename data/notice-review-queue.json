@@ -392,6 +392,69 @@
         "evidence": [],
         "checked_on": "2026-12-18"
       }
+    },
+    {
+      "id": "bc7e5f9a73f7d49ff6be",
+      "source_id": "cwc",
+      "source_name": "Central Warehousing Corporation — Careers",
+      "source_page": "https://cwceportal.com/careers",
+      "title": "Click here",
+      "notice_url": "https://cwceportal.com/Careers/Guidelines/47/47_Notice for Engagement of Advisor_EXIM_00cabd86-e740-4284-95bb-7eef71310dce.pdf",
+      "first_seen": "2026-12-31",
+      "status": "needs_human_review",
+      "review_checklist": {
+        "original_notice_checked": false,
+        "dates_checked": false,
+        "vacancies_checked": false,
+        "eligibility_checked": false,
+        "application_link_checked": false
+      },
+      "pdf_review": {
+        "status": "needs_manual_verification",
+        "page_count": 4,
+        "pages_scanned": 4,
+        "text_characters": 8072,
+        "method": "pypdf_text_only_no_ocr",
+        "evidence": [
+          {
+            "page": 1,
+            "excerpt": "Pay Scale/Level"
+          },
+          {
+            "page": 2,
+            "excerpt": "(i) Interested and eligible candidates shall have to apply Online through the link:"
+          },
+          {
+            "page": 2,
+            "excerpt": "https://www.cwceportal.com/Careers. The Link for Online Application shall remain active from"
+          },
+          {
+            "page": 2,
+            "excerpt": "• Self-Attested copies of Educational Qualification Certificate (Provisional/ Original)"
+          },
+          {
+            "page": 2,
+            "excerpt": "Note: Those candidates, who fulfil the eligibility criteria, shall only be called for Personal Interaction."
+          },
+          {
+            "page": 2,
+            "excerpt": "GM (Recruitment)"
+          },
+          {
+            "page": 3,
+            "excerpt": "6. Consultant/Advisor would be paid TA/DA/Hotel charges as per eligibility of the last post held at the time"
+          },
+          {
+            "page": 3,
+            "excerpt": "of retirement and in the case from other PSU/Govt., of the equivalent post in CWC, while on official tour,"
+          },
+          {
+            "page": 3,
+            "excerpt": "CWC. Hence, they will not be eligible/ entitled for any such benefits available to the employees of CWC."
+          }
+        ],
+        "checked_on": "2026-12-31"
+      }
     }
   ]
 }

@@ -20,17 +20,16 @@
     "ibps": {
       "name": "Institute of Banking Personnel Selection (IBPS)",
       "url": "https://www.ibps.in/",
-      "status": "unreachable",
-      "fingerprint": "fdc80eec4c23e88bb08a4531d0d891e4ae8c484292dee42c0faab52829f7395e",
-      "last_change_or_status_date": "2026-12-30",
-      "note": "Could not check: network/DNS/TLS error (SSLError); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "383d69d725565a9c845ce9dd748718c015e91c5a540c54df5b3b8793798c6a2f",
+      "last_change_or_status_date": "2026-12-31"
     },
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
       "status": "reachable",
-      "fingerprint": "f8484e0aa9108d196d83faf4400200b4f7bd6ac94cee42b3c820d15d74c258f4",
-      "last_change_or_status_date": "2026-12-30"
+      "fingerprint": "0e41063b4aaef6eb50f935def8133912c6ec6063ad1303ce4f7404c332d1ae59",
+      "last_change_or_status_date": "2026-12-31"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -60,15 +59,15 @@
       "name": "Central Teacher Eligibility Test",
       "url": "https://ctet.nic.in/",
       "status": "reachable",
-      "fingerprint": "7a9bfbde05bca5e226bf1133b6eaf733070df0b4d5e78d499476fe927d0db5ec",
-      "last_change_or_status_date": "2026-12-30"
+      "fingerprint": "25b1ee8a94b937a6096fb51bc3d8c3987e3572a2e77772548b50294e62583a7d",
+      "last_change_or_status_date": "2026-12-31"
     },
     "kvs": {
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "e637294be85d6822f24b3942083f3a8441270fc33ce70d227f948657d2fbf969",
-      "last_change_or_status_date": "2026-12-30"
+      "fingerprint": "eed7d5ba31759238220d6b5c3c765fbed4d36d0193784beafe140c94d52fff19",
+      "last_change_or_status_date": "2026-12-31"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
@@ -90,8 +89,8 @@
       "name": "Central Warehousing Corporation — Careers",
       "url": "https://cwceportal.com/careers",
       "status": "reachable",
-      "fingerprint": "a80876d9813215e909e4f1bba08b95f038b672a7f37360891ff58e8c7c9756ff",
-      "last_change_or_status_date": "2026-12-30"
+      "fingerprint": "b94ccd1d52b0fc372c524d1239d63b6373cfd8584652ad3ffbe7512f00c152d0",
+      "last_change_or_status_date": "2026-12-31"
     },
     "national-insurance": {
       "name": "National Insurance Company — Recruitment",

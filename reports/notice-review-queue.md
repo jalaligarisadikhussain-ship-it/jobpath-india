@@ -2,7 +2,7 @@
 
 **NOT published jobs.** These are links discovered on known official source pages.
 A link does not establish a real vacancy, open application, deadline or eligibility.
-**Total links:** 8 | **Awaiting review:** 8 | **PDFs examined:** 8
+**Total links:** 9 | **Awaiting review:** 9 | **PDFs examined:** 9
 
 **PDF evidence below is unverified text, not structured job data.**
 
@@ -19,6 +19,7 @@ qualification, age, fees, notification number, dates, corrigenda and application
 | Central Warehousing Corporation — Careers | Hindi | 2026-12-15 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/Information Handout Hindi 2026.pdf) |
 | Central Warehousing Corporation — Careers | English | 2026-12-15 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/45/Information Handout English 2026.pdf) |
 | Central Warehousing Corporation — Careers | Click here | 2026-12-18 | requires_ocr_or_manual_read | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/46/46_Advertisement for MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf) |
+| Central Warehousing Corporation — Careers | Click here | 2026-12-31 | needs_manual_verification | Needs review | [Source link](https://cwceportal.com/Careers/Guidelines/47/47_Notice for Engagement of Advisor_EXIM_00cabd86-e740-4284-95bb-7eef71310dce.pdf) |
 
 ## Unverified excerpts from original PDFs
 
@@ -43,6 +44,11 @@ These lines require checking the original layout, tables and any corrigenda.
 - PDF page 1: ONLINE EXAMINATION - RECRUITMENT OF ASSISTANT MANAGER (GENERAL), A SSISTANT MANAGER
 - PDF page 1: Structure of the test for the post of Assistant Manager (General)
 - PDF page 1: The minimum qualifying marks for the Language &amp; Comprehension Abilities - Descriptive Test for all the posts will
+
+### Click here
+- PDF page 1: Pay Scale/Level
+- PDF page 2: (i) Interested and eligible candidates shall have to apply Online through the link:
+- PDF page 2: https://www.cwceportal.com/Careers. The Link for Online Application shall remain active from
 
 
 **Safety:** Discovery does not edit the public jobs database.
