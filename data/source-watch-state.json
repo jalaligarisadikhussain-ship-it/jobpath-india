@@ -27,10 +27,9 @@
     "sbi": {
       "name": "State Bank of India Careers",
       "url": "https://sbi.co.in/web/careers",
-      "status": "unreachable",
-      "fingerprint": "0e41063b4aaef6eb50f935def8133912c6ec6063ad1303ce4f7404c332d1ae59",
-      "last_change_or_status_date": "2027-01-01",
-      "note": "Could not check: network/DNS/TLS error (SSLCertVerificationError); not proof of a closed recruitment"
+      "status": "reachable",
+      "fingerprint": "5014d54ff3880445aef5b9e6ff8503a83a36d1c5341ae98baa6eb54b74bbb384",
+      "last_change_or_status_date": "2027-01-02"
     },
     "rrb": {
       "name": "Railway Recruitment Board Chandigarh",
@@ -67,8 +66,8 @@
       "name": "Kendriya Vidyalaya Sangathan",
       "url": "https://kvsangathan.nic.in/",
       "status": "reachable",
-      "fingerprint": "711c6dd19fe2e12ac72ff278eb8c121ff8b52780f13b51c7a4747a5347f6230b",
-      "last_change_or_status_date": "2027-01-01"
+      "fingerprint": "2788c7b4f6cb14d61adb2aa151b8d6cb7c49d78b316b7c14eba15d45a7cada42",
+      "last_change_or_status_date": "2027-01-02"
     },
     "nvs": {
       "name": "Navodaya Vidyalaya Samiti",
